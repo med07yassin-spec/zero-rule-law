@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero Rule Law — سجل التطورات القانونية</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d31;--line:#263651;--text:#eef4ff;--muted:#a9b8cf;--cyan:#57d8d0;--gold:#f1c76d;--red:#ff8888;--green:#8fe0ac}*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#0b1220,#111c30);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}.wrap{max-width:1120px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-size:1.4rem;font-weight:850}.brand span{color:var(--cyan)}.pill,.tag{border:1px solid #3d5a78;border-radius:999px;padding:4px 11px;color:var(--cyan);font-size:.84rem;display:inline-block}.hero{padding:24px 0 14px}.hero h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.25;margin:12px 0}.muted,small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}.card{background:rgba(18,29,49,.96);border:1px solid var(--line);border-radius:16px;padding:16px}.metric{font-size:1.65rem;font-weight:850;color:var(--cyan)}h2{font-size:1.25rem;margin:28px 0 10px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:5px}.field.full{grid-column:1/-1}label{font-weight:700;font-size:.93rem}input,select,textarea{width:100%;border:1px solid #3a4c68;background:#0b1527;color:var(--text);border-radius:9px;padding:10px;font:inherit}textarea{min-height:85px;resize:vertical}.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--cyan);color:#09202a;font-weight:800;cursor:pointer;font:inherit}.btn.secondary{background:#243651;color:var(--text);border:1px solid #3a4c68}.btn.danger{background:#512b37;color:#ffe5eb;border:1px solid #824656}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.notice{border-right:4px solid var(--gold);background:#292619;padding:13px 15px;border-radius:9px;color:#f5e8c7;margin:16px 0}.list{display:grid;gap:10px}.item h3{margin:0 0 5px}.meta{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0}.tag{color:var(--muted);border-color:#40516a}.tag.green{color:var(--green);border-color:#38775b}.tag.gold{color:var(--gold);border-color:#806b3b}.tag.red{color:var(--red);border-color:#854c59}.item p{margin:6px 0}.empty{padding:22px;text-align:center;color:var(--muted);border:1px dashed #3a4c68;border-radius:12px}.footer{border-top:1px solid var(--line);margin-top:28px;padding-top:16px;color:var(--muted);font-size:.88rem}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar input{max-width:340px}.split{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.sources a{color:var(--cyan)}.authority-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.authority h3{margin:0 0 6px}.authority .btn{display:inline-block;text-decoration:none;margin:4px 4px 0 0}.statusline{padding:10px;border-radius:9px;background:#10283a;border:1px solid #28536a;margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}@media(max-width:720px){.grid,.formgrid{grid-template-columns:1fr}.wrap{padding:14px}}
+</style></head>
+<body><main class="wrap">
+<header class="top"><div class="brand">ZERO <span>RULE</span> LAW</div><span class="pill">نسخة تجريبية تفاعلية · قانون المغرب أولاً</span></header>
+<section class="hero"><span class="pill">ZERO CORE / ZERO WATCH / ZERO COMPARE</span><h1>سجلّ يتطور مع القوانين<br>نسخة، مصدر، تاريخ، وأثر</h1><p class="muted">هذه النسخة تسمح لك بإضافة تحديثات قانونية وحفظها على نفس الجهاز، ثم تصديرها. لا تتصل تلقائياً بالجريدة الرسمية ولا تتحقق وحدها من صحة البيانات.</p></section>
+<section class="grid"><div class="card"><div class="metric" id="countAll">0</div><div class="muted">تحديث مسجل في هذا المتصفح</div></div><div class="card"><div class="metric" id="countReview">0</div><div class="muted">يحتاج إلى مراجعة</div></div><div class="card"><div class="metric">+1 / 0 / -1</div><div class="muted">منهج تصنيف الأدلة في المشروع</div></div></section>
+<div class="notice"><b>قاعدة النزاهة:</b> لا نصنّف مادة قانونية بأنها مخالفة لمجرد اختلافها مع نص آخر. نسجل الإشكال كـ«محتمل» إلى أن تتم مقارنة النصوص النافذة والمصادر الموثوقة. الرموز +1 و0 و-1 ليست تصنيفات رسمية للمحاكم.</div>
+<h2>إضافة تحديث قانوني</h2><section class="card"><form id="updateForm"><div class="formgrid">
+<div class="field"><label for="country">الدولة</label><input id="country" value="المغرب" required></div>
+<div class="field"><label for="law">اسم القانون / رقمه</label><input id="law" placeholder="مثال: قانون المسطرة الجنائية 22.01" required></div>
+<div class="field"><label for="change">النص أو التعديل الجديد</label><input id="change" placeholder="مثال: القانون 03.23" required></div>
+<div class="field"><label for="published">تاريخ النشر</label><input id="published" type="date"></div>
+<div class="field"><label for="effective">تاريخ دخول حيز التنفيذ</label><input id="effective" type="date"></div>
+<div class="field"><label for="status">حالة النص</label><select id="status"><option>منشور ونافذ</option><option>منشور ولم يدخل حيز التنفيذ</option><option>مشروع قانون</option><option>غير متحقق منه</option></select></div>
+<div class="field"><label for="score">تصنيف أولي</label><select id="score"><option value="0">0 — غير محسوم / يحتاج أدلة</option><option value="1">+1 — أدلة مؤيدة</option><option value="-1">-1 — أدلة معارضة</option></select></div>
+<div class="field"><label for="review">حالة المراجعة</label><select id="review"><option>يحتاج إلى مراجعة</option><option>تم التحقق من المصدر</option><option>تحليل أولي فقط</option></select></div>
+<div class="field full"><label for="source">رابط المصدر الرسمي</label><input id="source" type="url" placeholder="https://..."></div>
+<div class="field full"><label for="oldText">الصيغة السابقة / المقتضى المتأثر</label><textarea id="oldText" placeholder="ألصق النص السابق أو رقم المادة إن توفر"></textarea></div>
+<div class="field full"><label for="newText">الصيغة الجديدة / وصف التغيير</label><textarea id="newText" placeholder="ألصق النص الجديد أو لخّص التغيير مع الإشارة للمادة"></textarea></div>
+<div class="field full"><label for="analysis">الأثر والتحليل والملاحظات</label><textarea id="analysis" placeholder="ما المواد التي قد تتأثر؟ ما الأدلة الناقصة؟ لا تسجل استنتاجاً بلا مصدر."></textarea></div>
+</div><div class="actions"><button class="btn" type="submit">حفظ التحديث</button><button class="btn secondary" type="reset">مسح الحقول</button></div></form></section>
+<h2>التحديثات المسجلة</h2><div class="split"><div class="toolbar"><input id="search" placeholder="ابحث باسم القانون أو رقم التعديل…"><select id="filter"><option value="all">كل الحالات</option><option>يحتاج إلى مراجعة</option><option>تم التحقق من المصدر</option><option>تحليل أولي فقط</option></select></div><div class="actions"><button class="btn secondary" id="exportBtn">تصدير JSON</button><button class="btn secondary" id="csvBtn">تصدير CSV</button><button class="btn secondary" id="importBtn">استيراد JSON</button><input id="importFile" type="file" accept="application/json,.json" hidden><button class="btn danger" id="clearBtn">حذف السجل المحلي</button></div></div>
+<div id="updates" class="list" style="margin-top:12px"></div>
+<h2>مصادر رسمية للبدء</h2><section class="card sources"><p>• <a href="https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7437_Ar.pdf" target="_blank" rel="noopener">الجريدة الرسمية عدد 7437 — القانون 03.23</a></p><p>• <a href="https://justice.gov.ma/2025/12/08/%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-03-23-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D9%84%D9%85%D8%B3%D8%B7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AC%D9%86/" target="_blank" rel="noopener">وزارة العدل — إعلان دخول القانون حيز التنفيذ</a></p><p>• <a href="https://adala.justice.gov.ma/" target="_blank" rel="noopener">البوابة القانونية لوزارة العدل</a></p></section>
+<h2>ربط المستجدات بالجهات المختصة</h2>
+<section class="card">
+<p class="muted">هذه وحدة إحالة تجريبية: تختار المستجد والجهة، ثم تُنشئ مذكرة محايدة قابلة للمراجعة والإرسال من طرفك. لا يوجد حالياً ربط تقني مباشر أو اتفاق رسمي مع أي مؤسسة، ولا يتم إرسال شيء دون تدخلك.</p>
+<div class="authority-grid">
+<article class="card authority"><h3>الأمانة العامة للحكومة</h3><p>مرجع مناسب للاستفسار عن النشر الرسمي والجريدة الرسمية والمساطر التشريعية ذات الصلة.</p><p class="muted">مكتب الضبط المركزي: 05 37 73 92 95</p><a class="btn secondary" href="https://www.sgg.gov.ma/Accueil/contacts.aspx" target="_blank" rel="noopener">الموقع الرسمي وبيانات الاتصال</a></article>
+<article class="card authority"><h3>وزارة العدل</h3><p>للملاحظات والاستفسارات المرتبطة بالتشريع والعدالة ضمن اختصاص الوزارة.</p><p class="muted">Mjustice@justice.gov.ma · 05 37 21 37 37</p><a class="btn secondary" href="https://justice.gov.ma/إتصال/" target="_blank" rel="noopener">صفحة الاتصال الرسمية</a></article>
+<article class="card authority"><h3>المجلس الوطني لحقوق الإنسان</h3><p>إذا كان المستجد يتعلق بحقوق الإنسان أو الحريات والضمانات الأساسية.</p><p class="muted">cndh@cndh.org.ma · 05 37 54 00 00</p><a class="btn secondary" href="https://cndh.ma/ar/contacter-le-cndh" target="_blank" rel="noopener">صفحة الاتصال الرسمية</a></article>
+<article class="card authority"><h3>مجلس النواب — لجنة العدل والتشريع وحقوق الإنسان</h3><p>قد تكون مناسبة للملاحظات التشريعية؛ القبول أو الإحالة يخضعان لإجراءات المجلس.</p><p class="muted">الهاتف المنشور: 05 37 67 96 96</p><a class="btn secondary" href="https://www.chambredesrepresentants.ma/fr/contactez-nous" target="_blank" rel="noopener">صفحة الاتصال الرسمية</a></article>
+</div>
+<div class="notice"><b>اختيار الجهة:</b> هذه اقتراحات عامة وليست حكماً بالاختصاص. تحقّق من الاختصاص والمسار الرسمي قبل إرسال أي مذكرة، ولا تُرسل بيانات شخصية أو ملفات سرية.</div>
+<h3>إعداد مذكرة إحالة</h3>
+<div class="formgrid">
+<div class="field"><label for="refRecord">المستجد المراد إحالته</label><select id="refRecord"><option value="">— اختر من السجل —</option></select></div>
+<div class="field"><label for="refAuthority">الجهة المقترحة</label><select id="refAuthority"><option value="sgg">الأمانة العامة للحكومة</option><option value="justice">وزارة العدل</option><option value="cndh">المجلس الوطني لحقوق الإنسان</option><option value="parliament">مجلس النواب — لجنة العدل والتشريع وحقوق الإنسان</option></select></div>
+<div class="field"><label for="refTopic">نوع الملاحظة</label><select id="refTopic"><option>طلب توضيح حول نص أو تاريخ نفاذ</option><option>ملاحظة تشريعية مقترحة</option><option>إشكال محتمل متعلق بحقوق أو ضمانات</option><option>طلب التحقق من مصدر رسمي</option></select></div>
+<div class="field"><label for="refContact">اسم المرسل أو صفته (اختياري)</label><input id="refContact" placeholder="مثال: فريق مشروع قانون الميزان الصفري"></div>
+<div class="field full"><label for="refDetails">تفاصيل الملاحظة والأدلة</label><textarea id="refDetails" placeholder="اذكر المادة، النصوص المقارنة، المصادر الرسمية، وما الذي يحتاج إلى تحقق. تجنب الجزم بوجود مخالفة دون دليل."></textarea></div>
+</div>
+<div class="actions"><button class="btn" id="makeReferral">إنشاء المذكرة</button><button class="btn secondary" id="copyReferral">نسخ المذكرة</button><button class="btn secondary" id="openReferral">فتح وسيلة الاتصال</button><button class="btn secondary" id="downloadReferral">تنزيل المذكرة TXT</button></div>
+<div id="refPreview" class="statusline" aria-live="polite">ستظهر المذكرة هنا بعد الضغط على «إنشاء المذكرة».</div>
+</section>
+<footer class="footer">Zero Rule Law · النموذج يحفظ البيانات محلياً في متصفح هذا الجهاز فقط. احفظ نسخة JSON احتياطية قبل تغيير الجهاز أو مسح بيانات المتصفح. لا توجد مزامنة سحابية أو تحديثات تلقائية أو رأي قانوني ملزم.</footer>
+</main>
+<script>
+const KEY='zrlaw_updates_v1'; let records=[];
+const $=id=>document.getElementById(id);
+function load(){try{records=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(records))records=[];}catch(e){records=[]}render()}
+function save(){localStorage.setItem(KEY,JSON.stringify(records));render()}
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function scoreLabel(s){return s==='1'?'+1 — أدلة مؤيدة':s==='-1'?'-1 — أدلة معارضة':'0 — غير محسوم'}
+function render(){const q=$('search').value.trim().toLowerCase(),f=$('filter').value;const filtered=records.filter(r=>(!q||[r.country,r.law,r.change,r.analysis,r.oldText,r.newText].join(' ').toLowerCase().includes(q))&&(f==='all'||r.review===f));$('countAll').textContent=records.length;$('countReview').textContent=records.filter(r=>r.review==='يحتاج إلى مراجعة').length;const box=$('updates');if(!filtered.length){box.innerHTML='<div class="empty">لا توجد تحديثات مطابقة. أضف تحديثاً من النموذج أعلاه أو استورد ملف JSON.</div>';return}box.innerHTML=filtered.slice().reverse().map(r=>`<article class="card item"><div class="split"><h3>${esc(r.law)} — ${esc(r.change)}</h3><button class="btn danger" data-delete="${esc(r.id)}">حذف</button></div><div class="meta"><span class="tag">${esc(r.country)}</span><span class="tag">${esc(r.status)}</span><span class="tag ${r.review==='تم التحقق من المصدر'?'green':'gold'}">${esc(r.review)}</span><span class="tag ${r.score==='-1'?'red':r.score==='1'?'green':'gold'}">${esc(scoreLabel(r.score))}</span></div><p><b>النشر:</b> ${esc(r.published||'غير محدد')} · <b>النفاذ:</b> ${esc(r.effective||'غير محدد')}</p>${r.oldText?`<p><b>السابق:</b> ${esc(r.oldText)}</p>`:''}${r.newText?`<p><b>الجديد:</b> ${esc(r.newText)}</p>`:''}${r.analysis?`<p><b>الأثر/الملاحظات:</b> ${esc(r.analysis)}</p>`:''}${r.source?`<p><b>المصدر:</b> <a href="${esc(r.source)}" target="_blank" rel="noopener" style="color:var(--cyan);overflow-wrap:anywhere">${esc(r.source)}</a></p>`:''}<small>سُجل محلياً: ${esc(r.created||'')}</small></article>`).join('');box.querySelectorAll('[data-delete]').forEach(b=>b.addEventListener('click',()=>{if(confirm('واش متأكد من حذف هاد السجل؟')){records=records.filter(r=>r.id!==b.dataset.delete);save()}}))}
+$('updateForm').addEventListener('submit',e=>{e.preventDefault();const r={id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),country:$('country').value.trim(),law:$('law').value.trim(),change:$('change').value.trim(),published:$('published').value,effective:$('effective').value,status:$('status').value,score:$('score').value,review:$('review').value,source:$('source').value.trim(),oldText:$('oldText').value.trim(),newText:$('newText').value.trim(),analysis:$('analysis').value.trim(),created:new Date().toLocaleString('ar-MA')};records.push(r);save();e.target.reset();$('country').value='المغرب';$('score').value='0';$('review').value='يحتاج إلى مراجعة';$('updates').scrollIntoView({behavior:'smooth',block:'start'})});
+$('search').addEventListener('input',render);$('filter').addEventListener('change',render);
+function download(name,content,type){const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+$('exportBtn').addEventListener('click',()=>download('zero-rule-law-updates.json',JSON.stringify(records,null,2),'application/json'));
+$('csvBtn').addEventListener('click',()=>{const cols=['country','law','change','published','effective','status','score','review','source','oldText','newText','analysis','created'];const cell=v=>'"'+String(v??'').replace(/"/g,'""')+'"';download('zero-rule-law-updates.csv',[cols.join(','),...records.map(r=>cols.map(c=>cell(r[c])).join(','))].join('\r\n'),'text/csv;charset=utf-8')});
+$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!Array.isArray(data))throw new Error('format');if(!confirm(`استيراد ${data.length} سجل؟ سيتم دمجها مع السجل الحالي.`))return;const known=new Set(records.map(r=>r.id));for(const r of data){if(r&&r.law&&r.change){if(!r.id||known.has(r.id))r.id=(crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random()));records.push(r)}}save();alert('تم الاستيراد. راجع البيانات والمصادر قبل الاعتماد.')}catch(err){alert('تعذر استيراد الملف. تأكد أنه JSON صادر عن هذه الأداة.')}e.target.value=''});
+$('clearBtn').addEventListener('click',()=>{if(confirm('هذا سيحذف كل السجلات من هذا المتصفح. هل صدّرت نسخة احتياطية؟')){records=[];save()}});
+
+const authorityInfo={
+ sgg:{name:'الأمانة العامة للحكومة',email:'',url:'https://www.sgg.gov.ma/Accueil/contacts.aspx'},
+ justice:{name:'وزارة العدل',email:'Mjustice@justice.gov.ma',url:'https://justice.gov.ma/إتصال/'},
+ cndh:{name:'المجلس الوطني لحقوق الإنسان',email:'cndh@cndh.org.ma',url:'https://cndh.ma/ar/contacter-le-cndh'},
+ parliament:{name:'مجلس النواب — لجنة العدل والتشريع وحقوق الإنسان',email:'',url:'https://www.chambredesrepresentants.ma/fr/contactez-nous'}
+};
+let referralText='';
+function refreshReferralOptions(){const sel=$('refRecord');const old=sel.value;sel.innerHTML='<option value="">— اختر من السجل —</option>'+records.slice().reverse().map(r=>`<option value="${esc(r.id)}">${esc(r.law)} — ${esc(r.change)}</option>`).join('');if(records.some(r=>r.id===old))sel.value=old}
+const originalRender=render;
+render=function(){originalRender();if($('refRecord'))refreshReferralOptions()};
+function buildReferral(){const r=records.find(x=>x.id===$('refRecord').value);const a=authorityInfo[$('refAuthority').value];const topic=$('refTopic').value;const sender=$('refContact').value.trim()||'مستخدم منصة قانون الميزان الصفري';const details=$('refDetails').value.trim()||'لم تُضف تفاصيل إضافية بعد.';const law=r?`${r.law} — ${r.change}`:'لم يتم اختيار مستجد من السجل';const source=r&&r.source?r.source:'لم يُدرج رابط مصدر في السجل';const pub=r&&r.published?r.published:'غير محدد';const eff=r&&r.effective?r.effective:'غير محدد';const status=r?r.status:'غير محددة';referralText=`إلى: ${a.name}
+الموضوع: ${topic} — إحالة ملاحظة للتحقق أو النظر
+
+السلام عليكم ورحمة الله وبركاته،
+
+أتقدم إليكم بهذه الملاحظة في إطار مشروع مدني/تقني باسم «قانون الميزان الصفري»، راجياً التفضل بالنظر فيها أو توجيهي إلى المسار المختص، وفق اختصاصات مؤسستكم وإجراءاتها. هذه المذكرة طلب تحقق/ملاحظة أولية وليست ادعاءً بوجود مخالفة قانونية مثبتة.
+
+المستجد: ${law}
+حالة النص المسجلة: ${status}
+تاريخ النشر: ${pub}
+تاريخ النفاذ: ${eff}
+المصدر المسجل: ${source}
+
+تفاصيل الملاحظة والأدلة:
+${details}
+
+ألتمس، إن كان ذلك ضمن اختصاصكم، التحقق من المعلومة أو إفادتي بالمرجع أو المسطرة المناسبة. أقرّ بأن التحليل الأولي قد يحتاج إلى استكمال ومراجعة قانونية.
+
+المرسل: ${sender}
+تاريخ إعداد المذكرة: ${new Date().toLocaleDateString('ar-MA')}
+
+مع خالص الاحترام.`;$('refPreview').textContent=referralText;return {a,r,topic,law}}
+$('makeReferral').addEventListener('click',buildReferral);
+$('copyReferral').addEventListener('click',async()=>{if(!referralText)buildReferral();try{await navigator.clipboard.writeText(referralText);alert('تم نسخ المذكرة. راجعها قبل الإرسال.')}catch(e){const range=document.createRange();range.selectNodeContents($('refPreview'));const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);alert('حدد النص وانسخه يدوياً من المذكرة الظاهرة.')}});
+$('openReferral').addEventListener('click',()=>{if(!referralText)buildReferral();const a=authorityInfo[$('refAuthority').value];const subject=encodeURIComponent('ملاحظة تشريعية / طلب تحقق — قانون الميزان الصفري');if(a.email){location.href=`mailto:${a.email}?subject=${subject}&body=${encodeURIComponent(referralText)}`}else{window.open(a.url,'_blank','noopener');alert('هذه الجهة تعتمد صفحة الاتصال/المراسلة الرسمية. انسخ المذكرة والصقها في النموذج الرسمي إن كان متاحاً؛ لم يتم إرسالها تلقائياً.')}});
+$('downloadReferral').addEventListener('click',()=>{if(!referralText)buildReferral();download('zero-rule-law-referral.txt','\ufeff'+referralText,'text/plain;charset=utf-8')});
+load();
+</script></body></html>
