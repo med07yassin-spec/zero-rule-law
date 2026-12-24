@@ -1,0 +1,139 @@
+{
+  "project": "ZERO BALANCE",
+  "release": "1.2.5",
+  "release_date": "2026-11-15",
+  "jurisdiction": "MA",
+  "owner": "محمد ياسين مرحوم",
+  "rights": "© ZERO BALANCE — الحقوق الفكرية والمنهجية: محمد ياسين مرحوم",
+  "release_note": "تجميع وحدات الواجهة والملفات البحثية وتوضيح حالة كل مكون.",
+  "modules": [
+    {
+      "id": "home",
+      "name": "البوابة الرئيسية",
+      "path": "/index.html",
+      "status": "published",
+      "scope": "مدخل إلى وحدات المشروع"
+    },
+    {
+      "id": "law-watch",
+      "name": "المرصد القانوني",
+      "path": "/law_updates.html",
+      "status": "published_prototype",
+      "scope": "عرض المستجدات المسجلة؛ لا يجلب التحديثات تلقائياً"
+    },
+    {
+      "id": "legal-register",
+      "name": "السجل القانوني",
+      "path": "/data/legal-register.json",
+      "status": "partial_register",
+      "scope": "سجل تأسيسي جزئي لا يشمل جميع القوانين"
+    },
+    {
+      "id": "expert-comparison",
+      "name": "مختبر الخبرة القضائية",
+      "path": "/expert-comparison.html",
+      "status": "research_prototype",
+      "scope": "اختبارات أولية لا تحسم النزاع"
+    },
+    {
+      "id": "data-privacy",
+      "name": "مختبر حماية المعطيات",
+      "path": "/data-privacy.html",
+      "status": "guidance_prototype",
+      "scope": "قائمة ضوابط وليست نظام حفظ ملفات"
+    },
+    {
+      "id": "specialized-reader",
+      "name": "القارئ المتخصص",
+      "path": "/role-readers.html",
+      "status": "published_ui_prototype",
+      "data": "/data/reader-profiles.json",
+      "scope": "تنظيم القراءة حسب الدور دون تكامل مؤسسي"
+    },
+    {
+      "id": "record-converter",
+      "name": "محول المحاضر",
+      "path": "/record-converter.html",
+      "status": "local_browser_prototype",
+      "scope": "إدخال يدوي منقح وتصدير JSON محلي؛ لا OCR ولا تحقق من الوقائع"
+    },
+    {
+      "id": "article-index-52-23",
+      "name": "فهرس القانون 52.23",
+      "path": "/data/article-index-52-23.json",
+      "status": "partial_thematic_index",
+      "scope": "مواد مختارة؛ ليس تفريغاً كاملاً"
+    },
+    {
+      "id": "cross-reference",
+      "name": "مصفوفة التقاطعات",
+      "path": "/data/cross-reference-matrix.json",
+      "status": "initial_tests",
+      "scope": "تصنيفات أولية مع أسباب وخطوات تحقق"
+    },
+    {
+      "id": "roadmap",
+      "name": "خريطة التطوير",
+      "path": "/docs/implementation-roadmap-ar.md",
+      "status": "published",
+      "scope": "تحديد الحالة والأولويات والقيود"
+    },
+    {
+      "id": "project-guide",
+      "name": "دليل المشروع",
+      "path": "/docs/project-guide-ar.md",
+      "status": "updated_1_2_5",
+      "scope": "المنهجية والضمانات والحدود"
+    },
+    {
+      "id": "data-protection-spec",
+      "name": "مواصفات حماية المعطيات",
+      "path": "/docs/zb-data-01.md",
+      "status": "guidance_document",
+      "scope": "لا تثبت وجود تخزين آمن أو اتصال بالمحاكم"
+    },
+    {
+      "id": "release-notes",
+      "name": "سجل الإصدار 1.2.5",
+      "path": "/docs/update-1.2.5.md",
+      "status": "published",
+      "scope": "قائمة التغييرات وحدود التحقق"
+    }
+  ],
+  "integrations": [
+    {
+      "name": "GitHub",
+      "status": "not_synchronized",
+      "reason": "صلاحية الكتابة عبر الاتصال غير مثبتة؛ لم ندّعِ المزامنة"
+    },
+    {
+      "name": "Vercel",
+      "status": "deployed",
+      "scope": "النشر الثابت للملفات والصفحات"
+    },
+    {
+      "name": "بوابة محاكم وجداول الجلسات",
+      "status": "not_connected",
+      "reason": "لا يوجد تكامل API موثق ومختبر في هذا الإصدار"
+    },
+    {
+      "name": "مصادر الجريدة الرسمية",
+      "status": "manual_verified_references",
+      "reason": "روابط رسمية مسجلة؛ لا يوجد جلب آلي حي داخل الصفحة"
+    }
+  ],
+  "quality_rules": [
+    "لا تحذف النسخ السابقة دون مقارنة واختبار.",
+    "لا تدرج مشروعاً كقانون نافذ قبل النشر والنفاذ.",
+    "لا تثبت تعارضاً R6 دون مراجعة النصين والاختصاص والزمن.",
+    "لا تدخل بيانات شخصية أو قضائية حساسة في النماذج التجريبية.",
+    "كل إضافة تحمل حالة وحدوداً واضحة."
+  ],
+  "next_priorities": [
+    "إكمال الفهرسة مادة بمادة للقانون 52.23.",
+    "مطابقة القانون 01.24 مع صور الجريدة الرسمية والتحقق من النفاذ.",
+    "استكمال مقارنة القانونين 22.01 و03.23 مادة بمادة.",
+    "تدقيق المتون الكاملة للقرارات المفهرسة في العدد 7559.",
+    "دراسة وسيلة تكامل قانونية وآمنة مع مصادر المحاكم وجداول الجلسات."
+  ]
+}
