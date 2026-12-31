@@ -1,96 +1,207 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>منهجية البرمجة القضائية | القاعدة الصفرية</title>
-    <style>
-        :root {
-            --primary: #0f172a;
-            --accent: #0284c7;
-            --bg: #f8fafc;
-            --text: #334155;
-        }
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background-color: var(--bg);
-            color: var(--text);
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-        header {
-            background-color: var(--primary);
-            color: white;
-            padding: 2rem 1rem;
-            text-align: center;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-        header h1 {
-            margin: 0 0 0.5rem 0;
-            font-size: 1.8rem;
-        }
-        header p {
-            margin: 0;
-            opacity: 0.8;
-            font-size: 1rem;
-        }
-        main {
-            flex: 1;
-            max-width: 800px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-            text-align: center;
-        }
-        .card {
-            background: white;
-            padding: 2rem;
-            border-radius: 12px;
-            box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
-            margin-bottom: 1.5rem;
-        }
-        .btn {
-            display: inline-block;
-            background-color: var(--accent);
-            color: white;
-            padding: 0.75rem 1.5rem;
-            border-radius: 8px;
-            text-decoration: none;
-            font-weight: bold;
-            transition: background-color 0.2s;
-        }
-        .btn:hover {
-            background-color: #0369a1;
-        }
-        footer {
-            text-align: center;
-            padding: 1rem;
-            background: #e2e8f0;
-            font-size: 0.875rem;
-            color: #64748b;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b27">
+  <meta name="description" content="الميزان الصفري — فضاء قانوني ومعرفي تفاعلي لتنظيم المعلومة وفهم القانون وفق منهجية قابلة للمراجعة.">
+  <title>الميزان الصفري | ZERO BALANCE</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172a26;
+      --deep: #102b27;
+      --deep-2: #183b34;
+      --gold: #c4a66a;
+      --gold-light: #e6d5aa;
+      --paper: #f6f3eb;
+      --white: #fffefa;
+      --muted: #66736d;
+      --line: rgba(196,166,106,.32);
+      --shadow: 0 24px 70px rgba(14,35,30,.13);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background: var(--paper);
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif; line-height: 1.8;
+    }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+    .topline { height: 5px; background: linear-gradient(90deg,var(--deep),var(--gold),var(--deep)); }
+    header {
+      color: var(--white); background:
+        radial-gradient(ellipse at 50% -30%, rgba(196,166,106,.2), transparent 55%),
+        linear-gradient(135deg,#0c211e,#173b33 58%,#102b27);
+      position: relative; overflow: hidden;
+    }
+    header:before, header:after {
+      content:""; position:absolute; width:290px; height:290px; border:1px solid rgba(230,213,170,.13);
+      transform:rotate(45deg); pointer-events:none;
+    }
+    header:before { top:-190px; right:-110px; }
+    header:after { bottom:-230px; left:-90px; }
+    .nav {
+      width:min(1160px,calc(100% - 40px)); margin:auto; padding:22px 0;
+      display:flex; justify-content:space-between; align-items:center; gap:20px;
+      border-bottom:1px solid rgba(230,213,170,.18); position:relative; z-index:1;
+    }
+    .brand { display:flex; align-items:center; gap:13px; text-decoration:none; }
+    .seal {
+      width:46px; height:46px; border:1px solid var(--gold); color:var(--gold-light);
+      display:grid; place-items:center; transform:rotate(45deg); border-radius:9px;
+      font-size:21px;
+    }
+    .seal span { transform:rotate(-45deg); }
+    .brand strong { display:block; font-size:16px; letter-spacing:.3px; }
+    .brand small { display:block; color:#c7d1ca; direction:ltr; text-align:right; font-size:11px; letter-spacing:1.6px; }
+    .nav a:last-child { color:var(--gold-light); text-decoration:none; font-size:13px; }
+    .hero {
+      width:min(1040px,calc(100% - 40px)); margin:auto; text-align:center;
+      padding:88px 0 104px; position:relative; z-index:1;
+    }
+    .eyebrow { color:var(--gold-light); font-size:12px; letter-spacing:2px; font-weight:700; }
+    h1 { margin:18px 0 5px; font-size:clamp(38px,7vw,68px); line-height:1.25; font-weight:750; }
+    .latin { color:var(--gold-light); direction:ltr; font-size:clamp(14px,2vw,18px); letter-spacing:5px; }
+    .hero p { max-width:720px; margin:25px auto 0; color:#e1e8e2; font-size:clamp(15px,2vw,18px); }
+    .actions { display:flex; justify-content:center; flex-wrap:wrap; gap:13px; margin-top:34px; }
+    .button {
+      display:inline-flex; align-items:center; justify-content:center; min-height:48px;
+      padding:10px 25px; border-radius:3px; text-decoration:none; font-weight:700; font-size:14px;
+      transition:transform .2s,background .2s;
+    }
+    .button:hover { transform:translateY(-2px); }
+    .primary { color:#142923; background:var(--gold-light); }
+    .secondary { color:#fff; border:1px solid rgba(230,213,170,.6); }
+    .frame {
+      width:min(1160px,calc(100% - 40px)); margin:-35px auto 0; position:relative; z-index:2;
+      background:var(--white); border:1px solid var(--line); box-shadow:var(--shadow);
+      padding:clamp(25px,5vw,54px);
+    }
+    .intro { display:grid; grid-template-columns:1.15fr .85fr; gap:45px; align-items:center; }
+    .kicker { color:#927744; font-size:12px; font-weight:800; letter-spacing:1px; }
+    h2 { color:var(--deep); margin:7px 0 14px; font-size:clamp(23px,3vw,31px); }
+    .intro p { margin:0; color:#53625b; }
+    .principle {
+      padding:24px; background:#f3f0e7; border-right:3px solid var(--gold);
+    }
+    .principle strong { display:block; color:var(--deep); font-size:18px; margin-bottom:8px; }
+    .principle p { font-size:14px; }
+    .section { width:min(1160px,calc(100% - 40px)); margin:78px auto; }
+    .section-head { text-align:center; margin-bottom:30px; }
+    .section-head p { color:var(--muted); margin:0; }
+    .corridors { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+    .corridor {
+      background:var(--white); border:1px solid #e7e0d1; padding:23px 20px; min-height:170px;
+      position:relative; transition:transform .2s,border-color .2s;
+    }
+    .corridor:hover { transform:translateY(-4px); border-color:var(--gold); }
+    .number { color:#a78b55; font-size:12px; letter-spacing:1px; }
+    .corridor h3 { color:var(--deep); margin:10px 0 5px; font-size:17px; }
+    .corridor p { color:var(--muted); font-size:13px; margin:0; }
+    .statement {
+      background:var(--deep); color:#f6f3eb; padding:42px 25px; text-align:center;
+      border-top:3px solid var(--gold);
+    }
+    .statement p { max-width:790px; margin:0 auto; font-size:clamp(17px,2.4vw,23px); }
+    .statement small { display:block; margin-top:15px; color:var(--gold-light); }
+    .notice {
+      background:#fffefa; border:1px solid #e6dcc6; padding:22px 25px;
+      color:#5e665f; font-size:13px;
+    }
+    .notice strong { color:var(--deep); }
+    footer { margin-top:75px; background:#0d211e; color:#dbe2dc; padding:35px 20px; text-align:center; }
+    footer strong { color:var(--gold-light); }
+    footer p { margin:5px 0; font-size:12px; color:#b8c5bd; }
+    @media (max-width:850px) {
+      .corridors { grid-template-columns:repeat(2,1fr); }
+      .intro { grid-template-columns:1fr; gap:24px; }
+      .hero { padding:68px 0 85px; }
+    }
+    @media (max-width:520px) {
+      .nav { width:calc(100% - 30px); }
+      .nav a:last-child { font-size:11px; }
+      .hero,.frame,.section { width:calc(100% - 28px); }
+      .corridors { grid-template-columns:1fr; }
+      .corridor { min-height:unset; }
+      .frame { padding:23px 18px; }
+      .latin { letter-spacing:3px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; }
+    }
+  </style>
 </head>
 <body>
+  <div class="topline"></div>
+  <header>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home" aria-label="الميزان الصفري، الصفحة الرئيسية">
+        <span class="seal" aria-hidden="true"><span>م</span></span>
+        <span><strong>الميزان الصفري</strong><small>ZERO BALANCE</small></span>
+      </a>
+      <a href="#corridors">استكشف الأروقة ↓</a>
+    </nav>
+    <div class="hero" id="home">
+      <div class="eyebrow">فضاء قانوني ومعرفي تفاعلي</div>
+      <h1>الميزان الصفري</h1>
+      <div class="latin">ZERO BALANCE</div>
+      <p>منهجية في قراءة الوقائع وتنظيم المعطيات وفهم القانون؛ حيث يسبق التوثيقُ الاستنتاجَ، ويظل كل تحليل قابلاً للمراجعة.</p>
+      <div class="actions">
+        <a class="button primary" href="#corridors">اكتشف فضاءات المشروع</a>
+        <a class="button secondary" href="#principle">تعرّف على المنهجية</a>
+      </div>
+    </div>
+  </header>
 
-    <header>
-        <h1>منهجية البرمجة القضائية</h1>
-        <p>مشروع القاعدة الصفرية - Zero Rule Law Multi-AI</p>
-    </header>
+  <main>
+    <section class="frame intro" id="principle">
+      <div>
+        <div class="kicker">الفكرة المؤسسة</div>
+        <h2>العدل يبدأ من دقة الميزان</h2>
+        <p>يعمل المشروع على تنظيم المعلومة القانونية والوقائع والوثائق في مسارات واضحة، مع إظهار مصادرها وحدودها، والتمييز بين الثابت والفرضية والاستنتاج. التقنية هنا وسيلة للفهم والمراجعة، وليست بديلاً عن الإنسان أو القضاء.</p>
+      </div>
+      <aside class="principle">
+        <strong>منهجية قابلة للتتبع</strong>
+        <p>المصدر قبل الاستنتاج. الواقعة قبل الوصف. الاحتمال ليس إثباتاً. والقرار القضائي من اختصاص القضاء وحده.</p>
+      </aside>
+    </section>
 
-    <main>
-        <div class="card">
-            <h2>مرحباً بكم في المنصة المباشرة</h2>
-            <p>تم إطلاق الواجهة بنجاح على شبكة الإنترنت عبر منصة Netlify.</p>
-            <a href="#" class="btn">استكشف النظام</a>
-        </div>
-    </main>
+    <section class="section" id="corridors">
+      <div class="section-head">
+        <div class="kicker">مسارات معرفية منظمة</div>
+        <h2>أروقة المشروع</h2>
+        <p>بوابات وظيفية واضحة، لا تجربة لعب أو تصفح عشوائي.</p>
+      </div>
+      <div class="corridors">
+        <article class="corridor"><span class="number">01 / التوجيه</span><h3>الاستقبال والتوجيه</h3><p>التعريف بالمشروع واختيار اللغة والبلد ومسار الخدمة.</p></article>
+        <article class="corridor"><span class="number">02 / التشريع</span><h3>المراجع القانونية</h3><p>الوصول إلى النصوص والمصادر الرسمية وحالة التحقق منها.</p></article>
+        <article class="corridor"><span class="number">03 / الحقوق</span><h3>فهم المساطر</h3><p>شرح الإجراءات والحقوق والوثائق والآجال بلغة مبسطة.</p></article>
+        <article class="corridor"><span class="number">04 / التوثيق</span><h3>تنظيم الوقائع والأدلة</h3><p>ترتيب المعطيات زمنياً وفصل المصدر عن الادعاء والاستنتاج.</p></article>
+        <article class="corridor"><span class="number">05 / الأدوات</span><h3>القارئ والمحوّل الذكي</h3><p>مساعدة في قراءة المستندات وتنظيمها وتحويل صيغها.</p></article>
+        <article class="corridor"><span class="number">06 / التكوين</span><h3>المحاكاة والتدريب</h3><p>سيناريوهات تعليمية وتمارين مهنية موسومة بأنها افتراضية.</p></article>
+        <article class="corridor"><span class="number">07 / المقارنة</span><h3>القانون عبر البلدان</h3><p>مقارنة مرجعية بحسب البلد واللغة وتوافر المصادر الرسمية.</p></article>
+        <article class="corridor"><span class="number">08 / الحوار</span><h3>المرافق الافتراضي</h3><p>مساعدة حوارية تشرح وتوجه وتحيل إلى المصادر.</p></article>
+      </div>
+    </section>
 
-    <footer>
-        <p>جميع الحقوق محفوظة &copy; 2026 - القاعدة الصفرية</p>
-    </footer>
+    <section class="statement">
+      <p>«فمن يعمل مثقال ذرة خيراً يره، ومن يعمل مثقال ذرة شراً يره»</p>
+      <small>المحاسبة الدقيقة — أساس تأملي لمنهجية الميزان الصفري</small>
+    </section>
 
+    <section class="section">
+      <div class="notice">
+        <strong>تنبيه مؤسسي وقانوني:</strong>
+        الميزان الصفري مشروع معرفي وتقني مستقل، وليس محكمة أو جهة رسمية، ولا يصدر أحكاماً أو قرارات ملزمة. المعلومات والمخرجات الآلية أدوات مساعدة تستلزم مراجعة المصادر والجهات المختصة. وتُعرض كل وظيفة بحسب حالة تنفيذها الفعلية، لا بحسب كونها ضمن الرؤية المستقبلية.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>الميزان الصفري — ZERO BALANCE</strong>
+    <p>صاحب المبادرة والتصور: محمد ياسين مرحوم</p>
+    <p>جميع الحقوق محفوظة لصاحب المشروع والمساهمين وفق حقوقهم المثبتة.</p>
+  </footer>
 </body>
 </html>
